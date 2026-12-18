@@ -1,0 +1,1 @@
+Move manifest.webmanifest and icons into public/ before deployment. See README.
